@@ -1,0 +1,37 @@
+<section id="education" class="section education">
+  <div class="container">
+    <p class="eyebrow">Foundations</p>
+    <h2 class="section-title">Education &amp; certifications</h2>
+    <p class="section-lede">
+      Formal study paired with certifications in the areas my work actually touches.
+    </p>
+
+    <div class="education__grid">
+
+      <!-- left column -->
+      <div class="education__col">
+        <h3 class="education__col-title">Education</h3>
+        <div class="education__card" *ngFor="let item of education">
+          <span class="education__marker">🎓</span>
+          <div>
+            <p class="education__item-title">{{ Diploma in Information Technology }}</p>
+            <p class="education__item-org">{{ Richfield }}</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- right column -->
+      <div class="education__col">
+        <h3 class="education__col-title">Certifications</h3>
+        <div class="education__cert" *ngFor="let cert of certifications">
+          <span class="education__cert-dot"></span>
+          <div>
+            <p class="education__item-title">{{ Microsoft Azure Fundamentals: AZ 900 }}</p>
+            <p class="education__item-org">{{ Microsoft }}</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

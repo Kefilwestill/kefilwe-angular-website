@@ -1,0 +1,58 @@
+.education__grid {
+  margin-top: 56px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.education__col-title {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+  margin-bottom: 20px;
+}
+
+/* both list rows share this layout: marker + text, with a divider under each */
+.education__card,
+.education__cert {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.education__card:last-child,
+.education__cert:last-child {
+  border-bottom: none;   /* no divider trailing after the last row */
+}
+
+.education__marker { font-size: 18px; margin-top: 2px; }
+
+.education__cert-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  margin-top: 7px;
+  flex-shrink: 0;   /* stops the dot from getting squashed by long text next to it */
+}
+
+.education__item-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.education__item-org {
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+/* stack the two columns on mobile instead of squeezing them side by side */
+@media (max-width: 760px) {
+  .education__grid { grid-template-columns: 1fr; gap: 40px; }
+}

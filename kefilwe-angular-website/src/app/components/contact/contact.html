@@ -1,0 +1,56 @@
+<section id="contact" class="section contact">
+  <div class="container contact__inner">
+
+    <!-- left side: intro + direct contact links -->
+    <div class="contact__intro">
+      <p class="eyebrow">Get in touch</p>
+      <h2 class="section-title">Let's build something that works for real people</h2>
+      <p class="section-lede">
+        Open to frontend roles, Angular collaborations, and conversations about cloud,
+        mentorship, or digital inclusion.
+      </p>
+
+      <div class="contact__channels">
+        <a *ngFor="let c of channels" [href]="c.href" target="_blank" rel="noopener" class="contact__channel">
+          <span class="contact__channel-label">{{ c.label }}</span>
+          <span class="contact__channel-value">{{ c.value }}</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- right side: the actual form -->
+    <form class="contact__form" [formGroup]="form" (ngSubmit)="onSubmit()">
+
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" type="text" formControlName="name" placeholder="Your name" />
+        <span class="field__error" *ngIf="form.get('name')?.touched && form.get('name')?.invalid">
+          Please enter your name.
+        </span>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" type="email" formControlName="email" placeholder="you@example.com" />
+        <span class="field__error" *ngIf="form.get('email')?.touched && form.get('email')?.invalid">
+          Please enter a valid email.
+        </span>
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" formControlName="message" placeholder="What are you working on?"></textarea>
+        <span class="field__error" *ngIf="form.get('message')?.touched && form.get('message')?.invalid">
+          Message should be at least 10 characters.
+        </span>
+      </div>
+
+      <button type="submit" class="btn btn--primary contact__submit">Send message</button>
+
+      <p class="contact__success" *ngIf="submitted()">
+        Thanks — your message has been noted. I'll get back to you soon.
+      </p>
+
+    </form>
+  </div>
+</section>

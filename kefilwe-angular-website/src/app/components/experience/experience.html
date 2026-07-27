@@ -1,0 +1,34 @@
+<section id="experience" class="section experience">
+  <div class="container">
+    <p class="eyebrow">Career story</p>
+    <h2 class="section-title">Where the work has taken me so far</h2>
+    <p class="section-lede">
+      A timeline of training, fellowships, and lead roles.
+    </p>
+
+    <ol class="timeline">
+      <li class="timeline__item" *ngFor="let role of roles">
+
+        <!-- left column: the dot and the vertical line -->
+        <div class="timeline__marker">
+          <span class="timeline__dot" [class.timeline__dot--current]="role.current"></span>
+          <span class="timeline__line"></span>
+        </div>
+
+        <!-- right column: the actual content card -->
+        <div class="timeline__card">
+          <div class="timeline__meta">
+            <span class="timeline__period">{{ role.period }}</span>
+            <span class="timeline__current" *ngIf="role.current">Current</span>
+          </div>
+          <h3 class="timeline__title">{{ role.title }}</h3>
+          <p class="timeline__org">{{ role.org }}</p>
+          <ul class="timeline__points">
+            <li *ngFor="let point of role.points">{{ point }}</li>
+          </ul>
+        </div>
+
+      </li>
+    </ol>
+  </div>
+</section>

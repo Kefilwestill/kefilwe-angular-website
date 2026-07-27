@@ -1,0 +1,39 @@
+<section id="home" class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <p class="eyebrow">Frontend Developer · Angular</p>
+      <h1 class="hero__title">
+        Kefilwe Makoro builds the connections<br>
+        between people and <span class="hero__accent">technology</span>.
+      </h1>
+      <p class="hero__tagline">
+        I'm an Angular developer and mLab STEP UP II Cloud &amp; Systems Administrator
+        Graduate, based in Johannesburg. I design and build two-sided platforms — from
+        businesss websites to mentorship networks.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View my work</a>
+        <a href="#contact" class="btn btn--ghost">Get in touch</a>
+      </div>
+
+      <div class="hero__links">
+        <a href="https://github.com/Kefilwestill" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/kefilwe-makoro" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:hello@kefilwemakoro.dev">hello&#64;kefilwemakoro.dev</a>
+      </div>
+    </div>
+
+    <div class="hero__aside">
+      <div class="hero__avatar">
+        <span class="hero__avatar-initials">KM</span>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat" *ngFor="let stat of stats">
+          <span class="hero__stat-value">{{ stat.value }}</span>
+          <span class="hero__stat-label">{{ stat.label }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

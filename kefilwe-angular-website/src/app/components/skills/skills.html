@@ -1,0 +1,16 @@
+<section id="skills" class="section skills">
+  <div class="container">
+    <p class="eyebrow">Toolbox</p>
+    <h2 class="section-title">Skills &amp; technologies</h2>
+
+    <div class="skills__grid">
+      <div class="skills__group" *ngFor="let group of groups">
+        <h3>{{ group.title }}</h3>
+        <p class="skills__note">{{ group.note }}</p>
+        <ul class="skills__list">
+          <li *ngFor="let skill of group.skills">{{ skill }}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
